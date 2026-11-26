@@ -76,8 +76,8 @@ The NPCM500 supports J-Link flash programming.
    west flash --tool jlink
    ```
 
-[def1]: https://github.com/nuvoton-CS00/zephyr/tree/npcm-3.7-rc1/boards/nuvoton/npcm500_evb/support/jlink
-[def2]: https://github.com/nuvoton-CS00/zephyr/tree/npcm-3.7-rc1/boards/nuvoton/npcm500_evb/support
+[def1]: https://github.com/Nuvoton-Israel/zephyr/tree/npcm-v3.7/boards/nuvoton/npcm500_evb/support/jlink
+[def2]: https://github.com/nuvoton-Israel/zephyr/tree/npcm-v3.7/boards/nuvoton/npcm500_evb/support
 
 #### NpcmFwProg
 `NpcmFwProg` is a tool to program firmware over a TTY serial connection. Refer to the [npcmFwProg repository](https://github.com/Nuvoton-Israel/npcmFwProg) for details.
